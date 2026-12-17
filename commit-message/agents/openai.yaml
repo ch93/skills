@@ -1,0 +1,7 @@
+interface:
+  display_name: "Commit Message"
+  short_description: "根据 Git 变更生成规范清晰且可直接使用的中文提交信息"
+  default_prompt: "使用 $commit-message 根据当前 Git 变更生成提交信息。"
+
+policy:
+  allow_implicit_invocation: true
